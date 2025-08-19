@@ -1,0 +1,18 @@
+[
+  {
+    "admin1Name_en": "Aleppo",
+    "admin1Name_ar": "حلب",
+    "admin1Pcode": "SY02",
+    "admin2Name_en": "Afrin",
+    "admin2Name_ar": "عفرين",
+    "admin2Pcode": "SY0203",
+    "admin3Name_en": "Afrin",
+    "admin3Name_ar": "مركز عفرين",
+    "admin3Pcode": "SY020300",
+    "admin4Name_en": "Abin - Efrin",
+    "admin4Name_ar": "ابين- عفرين",
+    "admin4Pcode": "Abin - Efrin",
+    "admin4Pcode2": "C1353",
+    "IsAdmin1Capital": "No",
+    "IsAdmin3Capital": "No",
+    "LastUpdateDate": 

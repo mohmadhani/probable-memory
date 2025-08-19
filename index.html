@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>دليل المنظمات الإنسانية في سوريا</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <img src="assets/logo.png" alt="Humanitarian Organizations Directory Logo" class="site-logo">
+                    <h1>دليل المنظمات الإنسانية</h1>
+                    <p>في الجمهورية العربية السورية</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Search Section -->
+    <section class="search-section">
+        <div class="container">
+            <div class="search-container">
+                <h2>ابحث عن المنظمة المناسبة لك</h2>
+                <p>استخدم الفلاتر أدناه للعثور على المنظمات الإنسانية التي تقدم الخدمات التي تحتاجها</p>
+                
+                <!-- Search Filters -->
+                <div class="filters-container">
+                <div class="filters-row">
+                    <div class="filter-group">
+                        <label for="governorate-filter">المحافظة</label>
+                        <select id="governorate-filter">
+                            <option value="">جميع المحافظات</option>
+                        </select>
+                    </div>
+                    
+                    <div class="filter-group">
+                        <label for="district-filter">الناحية</label>
+                        <select id="district-filter" disabled>
+                            <option value="">اختر المحافظة أولاً</option>
+                        </select>
+                    </div>
+                    
+                    <div class="filter-group">
+                        <label for="subdistrict-filter">المنطقة</label>
+                        <select id="subdistrict-filter" disabled>
+                            <option value="">اختر الناحية أولاً</option>
+                        </select>
+                    </div>
+                    
+                    <div class="filter-group">
+                        <label for="service-filter">نوع الخدمة</label>
+                        <select id="service-filter">
+                            <option value="">جميع الخدمات</option>
+                        </select>
+                    </div>
+                </div>
+                    
+                    <div class="search-input-container">
+                        <input type="text" id="search-input" placeholder="ابحث باسم المنظمة أو الخدمة...">
+                        <button id="search-btn" class="search-btn">
+                            <i class="fas fa-search"></i>
+                        </button>
+                    </div>
+                    
+                    <div class="filter-actions">
+                        <button id="clear-filters" class="clear-btn">
+                            <i class="fas fa-times"></i>
+                            مسح الفلاتر
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Results Section -->
+    <section class="results-section">
+        <div class="container">
+            <div class="results-header">
+                <h3 id="results-count">جاري تحميل البيانات...</h3>
+                <div class="view-toggle">
+                    <button id="grid-view" class="view-btn active">
+                        <i class="fas fa-th"></i>
+                    </button>
+                    <button id="list-view" class="view-btn">
+                        <i class="fas fa-list"></i>
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Loading Spinner -->
+            <div id="loading" class="loading">
+                <div class="spinner"></div>
+                <p>جاري تحميل البيانات...</p>
+            </div>
+            
+            <!-- Organizations Grid -->
+            <div id="organizations-container" class="organizations-grid">
+                <!-- Organizations will be populated here by JavaScript -->
+            </div>
+            
+            <!-- No Results Message -->
+            <div id="no-results" class="no-results" style="display: none;">
+                <i class="fas fa-search"></i>
+                <h3>لم يتم العثور على نتائج</h3>
+                <p>جرب تعديل معايير البحث أو إزالة بعض الفلاتر</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>حول الدليل</h4>
+                    <p>دليل شامل للمنظمات الإنسانية العاملة في سوريا لمساعدة المحتاجين في الوصول إلى الخدمات المناسبة</p>
+                </div>
+                <div class="footer-section">
+                    <h4>معلومات مهمة</h4>
+                    <ul>
+                        <li>يتم تحديث البيانات بشكل دوري</li>
+                        <li>للإبلاغ عن معلومات خاطئة، يرجى التواصل معنا</li>
+                        <li>جميع الخدمات المذكورة مجانية</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>تواصل معنا</h4>
+                    <div class="contact-info">
+                        <p><i class="fas fa-envelope"></i> info@humanitarian-directory.org</p>
+                        <p><i class="fas fa-phone"></i> +963-XXX-XXXXXX</p>
+                    </div>
+                </div>
+            </div>
+            <!-- Visitor Counter -->
+            <div class="visitor-counter">
+                <div class="counter-container">
+                    <div class="counter-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="counter-info">
+                        <span class="counter-label">عدد الزوار</span>
+                        <span id="visitor-count" class="counter-number">0</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 دليل المنظمات الإنسانية في سوريا. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script-final.js"></script>
+</body>
+
+
+</html>
+
